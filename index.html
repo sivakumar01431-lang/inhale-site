@@ -1,411 +1,195 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>INHALE — Breathe Easy</title>
-
-<meta name="description" content="Discover INHALE, your aromatic companion for moments of freshness and mindful breathing.">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INHALE Herbal Inhaler — 10+ botanicals inside</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-:root {
-  --green: #183c2c;
-  --light-green: #dce8d8;
-  --cream: #f7f5ec;
-  --yellow: #f1d66b;
-  --text: #23372c;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--cream);
-  color: var(--text);
-  overflow-x: hidden;
-}
-
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 8%;
-  background: var(--cream);
-}
-
-.logo {
-  font-size: 28px;
-  font-weight: 900;
-  letter-spacing: 4px;
-  color: var(--green);
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--green);
-  margin-left: 25px;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.hero {
-  min-height: 85vh;
-  padding: 70px 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  background:
-    radial-gradient(circle at 80% 45%, #e3ebd9 0%, transparent 45%),
-    var(--cream);
-}
-
-.hero-content {
-  max-width: 550px;
-  animation: fadeUp 1s ease both;
-}
-
-.tagline {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 12px;
-  font-weight: bold;
-  color: #66816a;
-  margin-bottom: 22px;
-}
-
-h1 {
-  font-size: clamp(48px, 7vw, 88px);
-  line-height: 1.05;
-  color: var(--green);
-  margin-bottom: 25px;
-}
-
-.hero-content p {
-  font-size: 18px;
-  line-height: 1.8;
-  max-width: 450px;
-  color: #526457;
-}
-
-.button {
-  display: inline-block;
-  margin-top: 32px;
-  padding: 16px 30px;
-  background: var(--green);
-  color: white;
-  text-decoration: none;
-  border-radius: 40px;
-  font-weight: bold;
-  transition: transform 0.3s, background 0.3s;
-}
-
-.button:hover {
-  transform: translateY(-4px);
-  background: #2c6045;
-}
-
-/* INHALE PRODUCT IMAGE */
-
-.product-scene {
-  position: relative;
-  width: 350px;
-  min-width: 300px;
-  min-height: 420px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.product-image {
-  display: block;
-  width: 100%;
-  max-width: 350px;
-  height: auto;
-  object-fit: contain;
-  position: relative;
-  z-index: 2;
-  border-radius: 12px;
-  box-shadow: 0 25px 50px #183c2c20;
-  animation: float 4s ease-in-out infinite;
-}
-
-/* FEATURES */
-
-section {
-  padding: 90px 8%;
-}
-
-.section-title {
-  text-align: center;
-  font-size: clamp(32px, 4vw, 48px);
-  color: var(--green);
-  margin-bottom: 18px;
-}
-
-.section-subtitle {
-  text-align: center;
-  color: #718071;
-  line-height: 1.7;
-  max-width: 600px;
-  margin: 0 auto 50px;
-}
-
-.features {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.feature-card {
-  padding: 35px;
-  background: white;
-  border-radius: 20px;
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.feature-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 40px #183c2c12;
-}
-
-.feature-icon {
-  font-size: 38px;
-  margin-bottom: 22px;
-}
-
-.feature-card h3 {
-  color: var(--green);
-  font-size: 22px;
-  margin-bottom: 15px;
-}
-
-.feature-card p {
-  color: #68786a;
-  line-height: 1.8;
-}
-
-/* ABOUT */
-
-.about {
-  background: var(--green);
-  color: white;
-  text-align: center;
-}
-
-.about h2 {
-  color: white;
-}
-
-.about p {
-  max-width: 700px;
-  margin: 25px auto 0;
-  line-height: 1.9;
-  color: #d9e5d9;
-}
-
-/* FOOTER */
-
-footer {
-  padding: 35px 8%;
-  text-align: center;
-  background: #10291e;
-  color: #c7d6c8;
-  font-size: 13px;
-}
-
-/* ANIMATIONS */
-
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-18px);
-  }
-}
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 768px) {
-  header {
-    padding: 20px 6%;
-  }
-
-  nav a {
-    margin-left: 12px;
-    font-size: 12px;
-  }
-
-  .hero {
-    flex-direction: column;
-    text-align: center;
-    padding: 60px 6%;
-  }
-
-  .hero-content p {
-    margin: auto;
-  }
-
-  .product-scene {
-    width: 100%;
-    min-width: 0;
-    min-height: 0;
-    max-width: 350px;
-    margin-top: 10px;
-  }
-
-  .product-image {
-    width: 100%;
-    max-width: 350px;
-  }
-
-  .features {
-    grid-template-columns: 1fr;
-  }
-
-  section {
-    padding: 65px 6%;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-  }
-}
+:root{--bg:#0f3d1e;--deep:#0a2a15;--ink:#f6ffe8;--muted:#b5d3a5;--lime:#9be22b;--sun:#ffdf2e;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;background:linear-gradient(var(--bg),transparent)}
+.logo{font-weight:800;font-size:1.5rem;letter-spacing:-.02em;color:var(--sun)}
+.btn{background:var(--sun);color:#10300f;border:0;border-radius:999px;padding:.7rem 1.5rem;font:600 1rem "Bricolage Grotesque",sans-serif;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+#stage{height:480vh;position:relative}
+.sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(65% 60% at 50% 55%,#2d7a2f 0%,var(--bg) 72%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.copy{position:absolute;left:5vw;bottom:12vh;max-width:min(14ch,80vw);opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s;pointer-events:none}
+.copy.on{opacity:1;transform:none}
+.copy h1,.copy h2{margin:0 0 .6rem;font-size:clamp(2.6rem,7vw,5.6rem);line-height:.92;letter-spacing:-.04em;font-weight:800;color:var(--ink)}
+.copy p{margin:0;color:var(--muted);max-width:30ch}
+#mascot{position:absolute;right:3vw;bottom:2vh;width:clamp(130px,22vw,300px);will-change:transform;filter:drop-shadow(0 14px 18px #0008)}
+.meter{position:absolute;right:5vw;top:18vh;width:5px;height:30vh;background:#ffffff26;border-radius:5px;overflow:hidden}
+.meter i{display:block;width:100%;background:var(--sun);height:0}
+.after{padding:14vh 5vw;background:var(--deep)}
+.after h2{font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.03em;line-height:1;margin:0 0 .8rem;max-width:16ch}
+.after>p{color:var(--muted);max-width:44ch;margin:0 0 3rem}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:2rem}
+.perks h3{font-size:1.25rem;margin:0 0 .3rem;color:var(--sun)}
+.perks p{margin:0;color:var(--muted);font-size:.95rem}
+.cta{padding:14vh 5vw;text-align:center;background:var(--sun);color:#10300f}
+.cta h2{font-size:clamp(2rem,5vw,4rem);margin:0 0 1.2rem;letter-spacing:-.03em;line-height:1}
+.cta .btn{background:#10300f;color:var(--ink)}
+footer{padding:2rem 5vw;color:var(--muted);font-size:.9rem;background:var(--deep)}
+@media(max-width:640px){.meter{display:none}.copy{bottom:22vh}}
+@media(prefers-reduced-motion:reduce){.copy{transition:none}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">INHALE</div>
-
-  <nav>
-    <a href="#features">Features</a>
-    <a href="#about">About</a>
-  </nav>
-</header>
-
+<nav><span class="logo">INHALE</span><a class="btn" href="#buy">Get yours</a></nav>
 <main>
-
-<section class="hero">
-
-  <div class="hero-content">
-    <div class="tagline">Your everyday breathing companion</div>
-
-    <h1>Breathe Easy.<br>Feel Fresh.</h1>
-
-    <p>
-      Discover your moment of freshness
-      with our botanical-inspired aromatic inhaler.
-      A little pause, a fresh feeling, and a moment for you.
-    </p>
-
-    <a href="#features" class="button">Discover INHALE</a>
+<div id="stage">
+  <div class="sticky">
+    <canvas id="gl" role="img" aria-label="3D INHALE herbal inhaler jar that opens and fills with herbs as you scroll"></canvas>
+    <div class="copy on" data-from="0" data-to="0.12"><h1>Twist it open.</h1><p>Scroll to open the cap and see what goes inside.</p></div>
+    <div class="copy" data-from="0.12" data-to="0.88"><h2>10+ botanicals, falling in.</h2><p>Fresh herbs, inspired by traditional Thai recipes.</p></div>
+    <div class="copy" data-from="0.88" data-to="1.1"><h2>Sealed. Ready to inhale.</h2><p>100% herbal, in your pocket.</p></div>
+    <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+    <img id="mascot" alt="INHALE lucky cat mascot hugging an inhaler" src="assets/mascot.png">
   </div>
-
-  <div class="product-scene">
-
-    <img
-      src="1DC08F55-C3FC-4D06-AF99-A60101268D71.png"
-      alt="INHALE Herbal Inhaler with its green bottle and yellow label"
-      class="product-image"
-    >
-
+</div>
+<section class="after">
+  <h2>One jar. Five quick resets.</h2>
+  <p>A herbal inhaler inspired by Thai tradition, made with more than 10 botanicals.</p>
+  <div class="perks">
+    <div><h3>Stress relief</h3><p>Take a calming breath anywhere.</p></div>
+    <div><h3>Clears nose</h3><p>Open up when you feel stuffy.</p></div>
+    <div><h3>Instant refresh</h3><p>A cool, minty wake-up.</p></div>
+    <div><h3>Relieves headache</h3><p>Ease tension on the go.</p></div>
+    <div><h3>100% herbal</h3><p>Plant-based, nothing artificial.</p></div>
   </div>
-
 </section>
-
-<section id="features">
-
-  <h2 class="section-title">A Fresh Moment, Anytime</h2>
-
-  <p class="section-subtitle">
-    Make a little space for freshness and mindful moments
-    throughout your day.
-  </p>
-
-  <div class="features">
-
-    <div class="feature-card">
-      <div class="feature-icon">🌿</div>
-      <h3>Botanical Inspired</h3>
-      <p>
-        Inspired by aromatic botanicals including mint,
-        eucalyptus, tulsi, clove and ginger.
-      </p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">🍃</div>
-      <h3>Fresh Feeling</h3>
-      <p>
-        Enjoy a refreshing aromatic experience
-        whenever you need a little pause.
-      </p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">🧘</div>
-      <h3>Mindful Moments</h3>
-      <p>
-        Take a moment for yourself and make
-        everyday freshness part of your routine.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-<section id="about" class="about">
-
-  <h2 class="section-title">Welcome to INHALE</h2>
-
-  <p>
-    Your journey to breathe easy starts here.
-    INHALE brings together botanical inspiration,
-    thoughtful design and everyday freshness.
-    Discover a simple way to make space for yourself
-    in the middle of a busy day.
-  </p>
-
-</section>
-
+<div class="cta" id="buy"><h2>Meet your new pocket habit.</h2><a class="btn" href="#">Shop INHALE</a></div>
 </main>
+<footer>© 2026 INHALE Herbal Inhaler. Replace the links and wording with your own.</footer>
 
-<footer>
-  © 2026 INHALE. Breathe Easy.
-</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const smooth=t=>t*t*(3-2*t);
 
+const canvas=document.getElementById('gl');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(35,1,0.1,60);
+scene.add(new THREE.AmbientLight(0xffffff,.7));
+const key=new THREE.DirectionalLight(0xffffff,1.0);key.position.set(4,6,7);scene.add(key);
+const rim=new THREE.PointLight(0xffe97a,1.1,30);rim.position.set(-5,3,-3);scene.add(rim);
+
+const bottle=new THREE.Group();scene.add(bottle);
+
+// jar body (translucent green plastic so herbs show inside)
+const prof=[[0,0],[1.05,0],[1.2,.15],[1.2,2.35],[1.06,2.62],[.98,2.72],[.98,2.95],[1.02,2.95]].map(p=>new THREE.Vector2(p[0],p[1]));
+const jar=new THREE.Mesh(new THREE.LatheGeometry(prof,72),new THREE.MeshPhongMaterial({color:0x5bd414,transparent:true,opacity:.42,shininess:90,specular:0xffffff,side:THREE.DoubleSide,depthWrite:false}));
+jar.renderOrder=3;bottle.add(jar);
+
+// herb bed that rises as leaves fall
+const bed=new THREE.Mesh(new THREE.CylinderGeometry(1.14,1.02,1,48),new THREE.MeshPhongMaterial({color:0x2e8a1c,transparent:true,opacity:.6}));
+bed.renderOrder=1;bottle.add(bed);
+
+// real label from your product photo
+const label=new THREE.Mesh(new THREE.CylinderGeometry(1.215,1.215,2.2,48,1,true,-.85,1.7),new THREE.MeshPhongMaterial({side:THREE.FrontSide,shininess:30}));
+label.position.y=1.28;label.renderOrder=2;bottle.add(label);
+const img=new Image();
+img.crossOrigin='anonymous';img.onload=()=>{const t=new THREE.Texture(img);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;t.needsUpdate=true;label.material.map=t;label.material.needsUpdate=true;};
+img.src='assets/label.jpg';
+renderer.outputEncoding=THREE.sRGBEncoding;
+label.rotation.y=Math.PI;// start; fixed below
+label.rotation.y=0;
+
+// ribbed lime cap
+const cap=new THREE.Group();
+const capMat=new THREE.MeshPhongMaterial({color:0x8be61e,shininess:50});
+cap.add(new THREE.Mesh(new THREE.CylinderGeometry(1.06,1.06,.82,64),capMat));
+const ribMat=new THREE.MeshPhongMaterial({color:0x6fcf10});
+for(let i=0;i<44;i++){const a=i/44*Math.PI*2;const r=new THREE.Mesh(new THREE.BoxGeometry(.06,.78,.07),ribMat);r.position.set(Math.cos(a)*1.07,0,Math.sin(a)*1.07);r.rotation.y=-a;cap.add(r);}
+cap.add(Object.assign(new THREE.Mesh(new THREE.CylinderGeometry(1.1,1.1,.08,64),capMat),{position:new THREE.Vector3(0,.4,0)}));
+cap.position.y=3.38;bottle.add(cap);
+
+// mint-style leaves
+const sh=new THREE.Shape();
+sh.moveTo(0,0);sh.quadraticCurveTo(.28,.18,0,.7);sh.quadraticCurveTo(-.28,.18,0,0);
+const leafGeo=new THREE.ShapeGeometry(sh);leafGeo.translate(0,-.35,0);
+const greens=[0x7fd13b,0x4fa83a,0xa6e04a,0x2f8a2f];
+const leaves=[];
+const TOP=6.8,NECK=3.1,N=140;
+for(let i=0;i<N;i++){
+  const m=new THREE.Mesh(leafGeo,new THREE.MeshPhongMaterial({color:greens[i%4],side:THREE.DoubleSide,shininess:25}));
+  const a=Math.random()*Math.PI*2,sr=Math.random()*2.2;
+  const ra=Math.random()*Math.PI*2,rr=Math.random()*.8;
+  m.userData={start:Math.random()*.55,dur:.4+Math.random()*.1,
+    sx:Math.cos(a)*sr,sz:Math.sin(a)*sr,
+    nx:(Math.random()-.5)*.6,nz:(Math.random()-.5)*.6,
+    rx:Math.cos(ra)*rr,rz:Math.sin(ra)*rr,ry:.3+Math.random()*1.5,
+    s1:Math.random()*8,s2:Math.random()*8,s3:Math.random()*8};
+  m.scale.setScalar(.8+Math.random()*.6);
+  m.visible=false;bottle.add(m);leaves.push(m);
+}
+
+let prog=0,mx=0;
+function update(p){
+  const close=smooth(clamp((p-.9)/.1)),open=1-close;
+  const c=clamp(p/.14),c2=smooth(clamp((p-.08)/.14));
+  cap.rotation.y=c*Math.PI*6*open;
+  cap.position.y=3.38+smooth(c)*.55*open+c2*1.5*open;
+  cap.position.x=c2*2.8*open;
+  cap.rotation.z=c2*.9*open;
+
+  const t=clamp((p-.2)/.7);
+  const level=.3+smooth(t)*1.3;
+  bed.scale.y=level;bed.position.y=level/2+.02;
+
+  for(const m of leaves){
+    const d=m.userData,l=clamp((t-d.start)/d.dur);
+    if(l<=0){m.visible=false;continue;}
+    m.visible=true;
+    const e=l*.5+l*l*.5,y=lerp(TOP,d.ry,e);
+    let x,z;
+    if(y>NECK){const a=smooth((TOP-y)/(TOP-NECK));x=lerp(d.sx,d.nx,a);z=lerp(d.sz,d.nz,a);}
+    else{const b=smooth(clamp((NECK-y)/(NECK-d.ry)));x=lerp(d.nx,d.rx,b);z=lerp(d.nz,d.rz,b);}
+    m.position.set(x,y,z);
+    const k=1-l*.7;
+    m.rotation.set(d.s1*l*k,d.s2*l*k,d.s3*l*k);
+  }
+  // keep label facing the viewer for most of the scroll, then show the sides
+  bottle.rotation.y=Math.sin(p*Math.PI)*.9+mx*.3;
+  bottle.rotation.x=.06*Math.sin(p*6);
+}
+
+const copies=[...document.querySelectorAll('.copy')];
+const bar=document.getElementById('bar'),mascot=document.getElementById('mascot');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function ui(p,time){
+  copies.forEach(el=>el.classList.toggle('on',p>=+el.dataset.from&&p<+el.dataset.to));
+  bar.style.height=(p*100)+'%';
+  const falling=p>.2&&p<.9;
+  const bob=reduce?0:Math.sin(time/300)*(falling?10:3);
+  mascot.style.transform=`translateY(${(1-smooth(clamp(p/.15)))*60+bob}px) rotate(${falling&&!reduce?Math.sin(time/220)*4:0}deg)`;
+}
+function resize(){
+  const w=canvas.clientWidth,h=canvas.clientHeight;
+  renderer.setSize(w,h,false);camera.aspect=w/h;
+  const narrow=w/h<.8;
+  camera.position.set(0,narrow?3.4:3,narrow?16:12);
+  camera.lookAt(0,narrow?3.2:2.7,0);
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize',resize);resize();
+function scrollP(){const r=document.getElementById('stage').getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight));}
+addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*2});
+function loop(time){
+  prog+=(scrollP()-prog)*.1;
+  update(prog);ui(prog,time);
+  renderer.render(scene,camera);
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+</script>
 </body>
 </html>
