@@ -1,161 +1,222 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>INHIL — Breathe Different</title>
-<meta name="description" content="INHIL herbal inhaler — your pocket-sized freshness companion.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INHALE – Herbal inhaler</title>
+<meta name="description" content="INHALE herbal inhaler, inspired by Thai tradition. Pop the cap, clear your head.">
+<meta property="og:image" content="assets/bottle.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--green:#075b35;--lime:#c9f53c;--yellow:#ffe65b;--cream:#fffbea;--pink:#ffb9c9;--ink:#10251b}
-*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#2f9a2f;--deep:#0e3b1a;--yellow:#ffe512;--mint:#eef5e2;--coral:#ff5a4e;--ink:#0e3b1a;--bg:var(--mint);
+--display:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e3b1a;--ink:#eef5e2}}
+*,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth}
-body{font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
-h1,h2,h3,.logo{font-family:"Baloo 2",sans-serif;line-height:1}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 7%}
-.logo{font-size:36px;font-weight:800;color:var(--green);letter-spacing:-2px}
-.links{display:flex;gap:24px;align-items:center}
-.links a{color:var(--ink);text-decoration:none;font-weight:700}
-.pill,.cta{display:inline-block;background:var(--green);color:white!important;padding:14px 24px;border-radius:40px;text-decoration:none;font-weight:700}
-.hero{min-height:680px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:55px 8%;background:var(--lime);border-radius:0 0 55px 55px;overflow:hidden}
-.tag{display:inline-block;background:white;padding:10px 18px;border-radius:40px;font-size:13px;font-weight:700;margin-bottom:25px;transform:rotate(-3deg)}
-h1{font-size:clamp(65px,8vw,120px);letter-spacing:-5px;color:var(--green)}
-h1 span{display:block;color:white;-webkit-text-stroke:2px var(--green)}
-.hero p{max-width:420px;font-size:18px;line-height:1.7;margin:25px 0}
-.visual{min-height:500px;position:relative;display:flex;align-items:center;justify-content:center;perspective:1000px}
-.bubble{position:absolute;width:390px;height:390px;background:var(--yellow);border-radius:50%}
-.bottle{width:min(75%,370px);position:relative;z-index:2;filter:drop-shadow(0 25px 25px #174a2730);animation:float 4s ease-in-out infinite}
-.mascot{position:absolute;width:190px;right:-5px;bottom:10px;z-index:3;animation:mascotFloat 3s ease-in-out infinite}
-.spark{position:absolute;font-size:55px;color:white;animation:spin 12s linear infinite}
-.s1{top:30px;right:40px}
-.s2{bottom:100px;left:20px;color:var(--green)}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-20px) rotate(3deg)}}
-@keyframes mascotFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-.marquee{background:var(--green);color:var(--lime);padding:18px 0;overflow:hidden;white-space:nowrap;font:800 27px "Baloo 2"}
-.marquee span{display:inline-block;padding-left:100%;animation:marquee 22s linear infinite}
-@keyframes marquee{to{transform:translateX(-100%)}}
-.section{padding:100px 8%}
-.title{text-align:center;font-size:clamp(42px,6vw,76px);color:var(--green);margin-bottom:20px}
-.sub{text-align:center;font-size:18px;margin-bottom:55px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.feature{background:white;border-radius:30px;padding:35px;min-height:240px;transition:transform .3s}
-.feature:hover{transform:translateY(-8px) rotate(-1deg)}
-.feature:nth-child(2){background:var(--pink)}
-.feature:nth-child(3){background:var(--yellow)}
-.emoji{font-size:45px;margin-bottom:20px}
-.feature h3{font-size:30px;margin-bottom:15px}
-.feature p{line-height:1.7}
-.ingredients{background:var(--green);color:white;border-radius:55px;padding:90px 8%;text-align:center}
-.ingredients h2{font-size:clamp(45px,6vw,80px);color:var(--lime);margin-bottom:20px}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:40px}
-.chips span{border:1px solid #ffffff60;border-radius:40px;padding:15px 25px;font-size:18px}
-.mascot-story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
-.mascot-story img{width:100%;max-width:550px;border-radius:30px}
-.mascot-story h2{font-size:clamp(45px,6vw,75px);color:var(--green);margin-bottom:25px}
-.mascot-story p{font-size:18px;line-height:1.8}
-footer{background:var(--ink);color:white;padding:50px 8%;text-align:center;border-radius:50px 50px 0 0}
-footer .logo{color:var(--lime);margin-bottom:15px}
-footer p{margin:12px 0}
-@media(max-width:768px){
-nav{padding:18px 6%}
-.links a:not(.pill){display:none}
-.hero{grid-template-columns:1fr;text-align:center;padding:55px 6% 20px}
-.hero p{margin:25px auto}
-.hero h1{font-size:75px}
-.visual{min-height:430px}
-.bubble{width:290px;height:290px}
-.bottle{width:75%;max-width:300px}
-.mascot{width:135px;right:0}
-.features{grid-template-columns:1fr}
-.section{padding:70px 6%}
-.ingredients{border-radius:35px;padding:70px 6%}
-.mascot-story{grid-template-columns:1fr;text-align:center}
-}
-@media(prefers-reduced-motion:reduce){
-*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
-}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--body);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;margin:0}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.btn{display:inline-block;border:3px solid #0e3b1a;background:var(--coral);color:#fff;font:700 1rem var(--body);padding:.7rem 1.4rem;border-radius:999px;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 #0e3b1a;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #0e3b1a}
+.sale{background:var(--coral);color:#fff;text-align:center;font-weight:700;padding:.5rem 1rem;font-size:.95rem;position:relative;z-index:21}
+.sale a{margin-left:.5rem}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.25rem;background:var(--yellow);color:#0e3b1a}
+nav b{display:flex;align-items:center;gap:.5rem;font:400 1.5rem var(--display);letter-spacing:.02em}
+nav b img{height:2rem;width:auto}
+nav .btn{padding:.4rem 1rem;box-shadow:none}
+
+/* marquee */
+.tick{overflow:hidden;white-space:nowrap;background:var(--deep);color:var(--yellow);border-block:3px solid #0e3b1a;padding:.7rem 0;font:400 1.4rem var(--display)}
+.tick.alt{background:var(--yellow);color:#0e3b1a}
+.tick div{display:inline-block;animation:slide 24s linear infinite}
+.tick span{padding:0 1.2rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* hero */
+.hero{height:300vh;background:var(--green);color:var(--yellow);position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.stage h1{position:absolute;top:13vh;left:0;right:0;text-align:center;font-size:clamp(3rem,13vw,10rem);padding:0 1rem}
+.stage p.sub{position:absolute;bottom:9vh;left:0;right:0;text-align:center;font-weight:500;padding:0 1.25rem;color:#fff}
+#bottle{height:min(56vh,520px);width:auto;will-change:transform;filter:drop-shadow(0 18px 0 rgba(0,0,0,.25));z-index:2}
+.hint{position:absolute;bottom:3vh;left:0;right:0;text-align:center;font-size:.85rem;color:#fff;opacity:.8}
+
+section{padding:5rem 0}
+h2{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:1.25rem}
+.lead{max-width:38rem}
+.meet{display:grid;gap:2rem;align-items:center;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.meet img{width:min(18rem,80%);height:auto;margin:auto;display:block;filter:drop-shadow(8px 10px 0 rgba(14,59,26,.25))}
+.mascot{display:block;width:min(20rem,70%);height:auto;margin:0 0 1.5rem}
+.cols{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-top:2rem}
+.pill{border:3px solid var(--ink);border-radius:1.5rem;padding:1.25rem;background:var(--bg);position:relative}
+.pill:nth-child(odd){background:var(--yellow);color:#0e3b1a;border-color:#0e3b1a}
+.pill h3{font-size:1.5rem;margin-bottom:.4rem}
+.pill p{margin:0}
+.band{background:var(--yellow);color:#0e3b1a}
+.band .pill{background:#fff;border-color:#0e3b1a;color:#0e3b1a}
+.band .pill:nth-child(3n+2){background:var(--green);color:#fff}
+.ing{position:relative;overflow:hidden}
+.leaf{position:absolute;width:4.5rem;opacity:.9;pointer-events:none;animation:float 6s ease-in-out infinite}
+.leaf:nth-of-type(2){animation-delay:-2s}.leaf:nth-of-type(3){animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}
+
+.prices{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));margin-top:2rem}
+.tier{background:#fff;color:#0e3b1a;border:3px solid #0e3b1a;border-radius:1.5rem;padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;box-shadow:6px 6px 0 #0e3b1a}
+.tier.best{background:var(--coral);color:#fff}
+.tier .n{font:400 1.4rem var(--display)}
+.tier .p{font:400 2.6rem var(--display)}
+.tier small{opacity:.85}
+.tier .btn{margin-top:auto;text-align:center;background:#0e3b1a;box-shadow:none}
+.tier.best .btn{background:var(--yellow);color:#0e3b1a}
+.reviews{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:2rem}
+.rev{border:3px solid #0e3b1a;border-radius:1.5rem;background:#fff;color:#0e3b1a;padding:1.25rem}
+.rev b{display:block;margin-top:.5rem}
+.stars{color:#e8a200;letter-spacing:.1em}
+footer{background:var(--deep);color:#eef5e2;padding:3rem 0}
+footer img{height:3.2rem;width:auto;display:block;margin-bottom:.5rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.tick div,.leaf{animation:none}}
 </style>
 </head>
 <body>
-<nav>
-  <div class="logo">INHIL.</div>
-  <div class="links">
-    <a href="#product">Product</a>
-    <a href="#ingredients">Ingredients</a>
-    <a href="#mascot">Our mascot</a>
-    <a href="#product" class="pill">Discover INHIL ↗</a>
-  </div>
-</nav>
+<div class="sale">Launch offer: the more jars you pick, the less each one costs. <a href="#buy" style="text-decoration:underline">See packs</a></div>
+<nav><b><img src="assets/cat.png" alt="" width="42" height="32">INHALE</b><a class="btn" href="#buy">Buy now</a></nav>
 
-<section class="hero">
-  <div>
-    <div class="tag">YOUR NEW EVERYDAY ESSENTIAL ✨</div>
-    <h1>BREATHE<span>DIFFERENT.</span></h1>
-    <p>Your little pocket of freshness. Herbal vibes, wherever life takes you.</p>
-    <a href="#product" class="cta">Meet your new vibe ↗</a>
+<header class="hero" id="hero">
+  <div class="stage">
+    <h1>Pop the cap. Clear the head.</h1>
+    <img id="bottle" src="assets/bottle.png" alt="INHALE herbal inhaler jar with a cat mascot on a yellow label" width="585" height="1040">
+    <p class="sub">A herbal inhaler for stuffy rooms, long commutes and 3&nbsp;pm slumps.</p>
+    <div class="hint">Scroll to drop the jar ↓</div>
   </div>
-  <div class="visual">
-    <div class="bubble"></div>
-    <div class="spark s1">✳</div>
-    <div class="spark s2">✦</div>
-    <img src="bottle.jpg" alt="INHIL herbal inhaler bottle" class="bottle">
-    <img src="mascot.jpg" alt="INHIL cat mascot" class="mascot">
+</header>
+
+<div class="tick" aria-hidden="true"><div id="t1"></div></div>
+
+<section>
+  <div class="wrap meet">
+    <div>
+      <h2>Meet INHALE</h2>
+      <p class="lead">A pocket-size herbal inhaler for quick, cooling resets. Open it, take a slow breath, and get back to your day.</p>
+      <p><a class="btn" href="#buy">Try it now</a></p>
+    </div>
+    <img src="assets/bottle.png" alt="INHALE jar" width="585" height="1040" loading="lazy">
   </div>
 </section>
 
-<div class="marquee">
-  <span>BREATHE EASY ✦ STAY FRESH ✦ CARRY YOUR VIBE ✦ BREATHE EASY ✦ STAY FRESH ✦ CARRY YOUR VIBE ✦</span>
-</div>
+<div class="tick alt" aria-hidden="true"><div id="t2"></div></div>
 
-<section class="section" id="product">
-  <h2 class="title">Small bottle. Big energy.</h2>
-  <p class="sub">Your pocket-sized freshness companion.</p>
-  <div class="features">
-    <article class="feature">
-      <div class="emoji">🌿</div>
-      <h3>Herbal vibes</h3>
-      <p>Inspired by botanical ingredients and traditional herbal aromas.</p>
-    </article>
-    <article class="feature">
-      <div class="emoji">🎒</div>
-      <h3>Always with you</h3>
-      <p>A compact companion for your everyday adventures.</p>
-    </article>
-    <article class="feature">
-      <div class="emoji">✨</div>
-      <h3>Your fresh moment</h3>
-      <p>Take a moment for yourself wherever the day takes you.</p>
-    </article>
+<section>
+  <div class="wrap">
+    <img class="mascot" src="assets/cat.png" alt="INHALE cat mascot hugging a jar" width="700" height="536" loading="lazy">
+    <h2>Our story</h2>
+    <p class="lead">INHALE takes the Thai herbal inhaler tradition and turns it into a bright, loud, everyday carry. The cat on the jar is our mascot, and it approves.</p>
+    <p><a class="btn" href="#buy">Grab yours</a></p>
   </div>
 </section>
 
-<section class="ingredients" id="ingredients">
-  <h2>Nature hits different.</h2>
-  <p>Meet the botanicals behind the INHIL experience.</p>
-  <div class="chips">
-    <span>Mint 🌿</span>
-    <span>Eucalyptus</span>
-    <span>Tulsi</span>
-    <span>Camphor</span>
-    <span>Clove</span>
-    <span>Ginger</span>
+<section class="ing band">
+  <svg class="leaf" style="top:2rem;right:6%" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z" fill="#2f9a2f" stroke="#0e3b1a" stroke-width="4"/><path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/></svg>
+  <svg class="leaf" style="top:45%;right:2%" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z" fill="#8be21a" stroke="#0e3b1a" stroke-width="4"/><path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/></svg>
+  <svg class="leaf" style="bottom:3rem;right:10%" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z" fill="#2f9a2f" stroke="#0e3b1a" stroke-width="4"/><path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/></svg>
+  <div class="wrap">
+    <h2>What’s inside</h2>
+    <div class="cols" id="ing"></div>
   </div>
 </section>
 
-<section class="section mascot-story" id="mascot">
-  <div>
-    <h2>Meet your freshness buddy.</h2>
-    <p>Cute, curious, and always ready to bring a little freshness to your day. Meet the INHIL cat — your new favourite pocket-sized companion.</p>
+<section>
+  <div class="wrap">
+    <h2>Find your moments</h2>
+    <div class="cols" id="modes"></div>
   </div>
-  <img src="mascot.jpg" alt="INHIL cat mascot holding an inhaler">
+</section>
+
+<section class="band" id="buy">
+  <div class="wrap">
+    <h2>Pick your pack</h2>
+    <p class="lead">More jars, lower price per jar. Payment is handled by Razorpay.</p>
+    <div class="prices" id="prices"></div>
+  </div>
+</section>
+
+<section id="revsec" hidden>
+  <div class="wrap">
+    <h2>Loved by the loud</h2>
+    <div class="reviews" id="revs"></div>
+  </div>
 </section>
 
 <footer>
-  <div class="logo">INHIL.</div>
-  <p>Breathe different. Live your vibe.</p>
-  <p>© 2026 INHIL. All rights reserved.</p>
+  <div class="wrap">
+    <div><img src="assets/cat.png" alt="" width="70" height="54"><b style="font:400 1.6rem var(--display)">INHALE</b><p>Herbal inhaler, inspired by Thai tradition.<br>Add your company name and address here.<br>Email: add your care email</p></div>
+    <ul>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="shipping-policy.html">Shipping policy</a></li>
+      <li><a href="return-policy.html">Returns, refunds and cancellation</a></li>
+      <li><a href="terms.html">Terms and conditions</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </div>
 </footer>
+
+<script>
+/* ---- EDIT THESE ---- */
+const PACKS=[ /* replace each "#" with that pack's Razorpay Payment Link */
+  {n:"1 jar",q:1,p:179,old:"",link:"#"},
+  {n:"2 jars",q:2,p:350,old:"₹358",link:"#"},
+  {n:"3 jars",q:3,p:500,old:"₹537",link:"#",best:true},
+  {n:"4 jars",q:4,p:600,old:"₹716",link:"#"}
+];
+const INGREDIENTS=[ /* replace with your real ingredients */
+  ["Peppermint","A crisp, cooling lift."],["Camphor","Strong, clean and cooling."],["Eucalyptus","Sharp and leafy."],
+  ["Lemongrass","Bright and citrusy."],["Holy basil","A rooted herbal note."],["+ more botanicals","10+ in every jar."]
+];
+const REVIEWS=[ /* real reviews only, e.g. {t:"Short quote",by:"Name"} */ ];
+const MODES=[
+  ["Work mode","For long tabs, longer calls and a quick brain reboot."],
+  ["Study mode","Keep it by your notes for a breath before the next chapter."],
+  ["Commute mode","Crowded ride, long route, one pocket ritual."],
+  ["Travel mode","Airports, road trips and train platforms."],
+  ["Gym mode","One inhale before the next set."],
+  ["Late-night mode","When the day stretches and you need one small reset."],
+  ["Social mode","Before the plan, after the plan, always in the bag."]
+];
+/* -------------------- */
+const $=id=>document.getElementById(id);
+const card=([h,t])=>`<div class="pill"><h3>${h}</h3><p>${t}</p></div>`;
+$("ing").innerHTML=INGREDIENTS.map(card).join("");
+$("modes").innerHTML=MODES.map(card).join("");
+$("t1").innerHTML=Array(16).fill("<span>Open. Inhale. Reset. ✦</span>").join("");
+$("t2").innerHTML=Array(16).fill("<span>Thai inspired ✦ Pocket reset ✦ Cat approved ✦ Herbal and loud</span>").join("");
+$("prices").innerHTML=PACKS.map(k=>
+ `<div class="tier${k.best?" best":""}"><span class="n">${k.n}</span><span class="p">₹${k.p}</span>`+
+ `<small>${k.old?`<s>${k.old}</s> · `:""}₹${Math.round(k.p/k.q)} per jar</small>`+
+ `<a class="btn" href="${k.link}" data-pack="${k.n}">Buy ${k.n}</a></div>`).join("");
+$("prices").addEventListener("click",e=>{
+ const a=e.target.closest("a[data-pack]");
+ if(a&&a.getAttribute("href")==="#"){e.preventDefault();alert("Add your Razorpay Payment Link for "+a.dataset.pack+" in the PACKS list.");}
+});
+if(REVIEWS.length){$("revsec").hidden=false;
+ $("revs").innerHTML=REVIEWS.map(r=>`<div class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>“${r.t}”</p><b>${r.by}</b></div>`).join("");}
+
+/* scroll-driven jar drop */
+const hero=$("hero"),b=$("bottle");
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function tick(){
+ const r=hero.getBoundingClientRect(),max=hero.offsetHeight-innerHeight;
+ const t=Math.min(1,Math.max(0,-r.top/max));
+ const e=t<.7?(t/.7):1;
+ const bounce=t>.7?Math.sin((t-.7)/.3*Math.PI*2)*(1-(t-.7)/.3)*-26:0;
+ b.style.transform=`translateY(${-(1-e*e)*innerHeight*.75+bounce}px) rotate(${(1-e)*-70+6}deg)`;
+}
+if(calm){b.style.transform="rotate(6deg)"}else{addEventListener("scroll",tick,{passive:true});addEventListener("resize",tick);tick()}
+</script>
 </body>
 </html>
