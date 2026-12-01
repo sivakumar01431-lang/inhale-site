@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,125 +6,559 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INHALE – Herbal inhaler</title>
 <meta name="description" content="INHALE herbal inhaler, inspired by Thai tradition. Pop the cap, clear your head.">
-<meta property="og:image" content="assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/bottle.png">
+<meta property="og:image" content="bottle.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--green:#2f9a2f;--deep:#0e3b1a;--yellow:#ffe512;--mint:#eef5e2;--coral:#ff5a4e;--ink:#0e3b1a;--bg:var(--mint);
---display:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e3b1a;--ink:#eef5e2}}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--body);overflow-x:hidden}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;margin:0}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
-.btn{display:inline-block;border:3px solid #0e3b1a;background:var(--coral);color:#fff;font:700 1rem var(--body);padding:.7rem 1.4rem;border-radius:999px;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 #0e3b1a;transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #0e3b1a}
-.sale{background:var(--coral);color:#fff;text-align:center;font-weight:700;padding:.5rem 1rem;font-size:.95rem;position:relative;z-index:21}
-.sale a{margin-left:.5rem}
-nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.25rem;background:var(--yellow);color:#0e3b1a}
-nav b{display:flex;align-items:center;gap:.5rem;font:400 1.5rem var(--display);letter-spacing:.02em}
-nav b img{height:2rem;width:auto}
-nav .btn{padding:.4rem 1rem;box-shadow:none}
+:root {
+  --green: #2f9a2f;
+  --deep: #0e3b1a;
+  --yellow: #ffe512;
+  --mint: #eef5e2;
+  --coral: #ff5a4e;
+  --ink: #0e3b1a;
+  --bg: var(--mint);
 
-/* marquee */
-.tick{overflow:hidden;white-space:nowrap;background:var(--deep);color:var(--yellow);border-block:3px solid #0e3b1a;padding:.7rem 0;font:400 1.4rem var(--display)}
-.tick.alt{background:var(--yellow);color:#0e3b1a}
-.tick div{display:inline-block;animation:slide 24s linear infinite}
-.tick span{padding:0 1.2rem}
-@keyframes slide{to{transform:translateX(-50%)}}
+  --display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --body: "DM Sans", system-ui, sans-serif;
 
-/* hero */
-.hero{height:300vh;background:var(--green);color:var(--yellow);position:relative}
-.stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
-.stage h1{position:absolute;top:13vh;left:0;right:0;text-align:center;font-size:clamp(3rem,13vw,10rem);padding:0 1rem}
-.stage p.sub{position:absolute;bottom:9vh;left:0;right:0;text-align:center;font-weight:500;padding:0 1.25rem;color:#fff}
-#bottle{height:min(56vh,520px);width:auto;will-change:transform;filter:drop-shadow(0 18px 0 rgba(0,0,0,.25));z-index:2}
-.hint{position:absolute;bottom:3vh;left:0;right:0;text-align:center;font-size:.85rem;color:#fff;opacity:.8}
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
 
-section{padding:5rem 0}
-h2{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:1.25rem}
-.lead{max-width:38rem}
-.meet{display:grid;gap:2rem;align-items:center;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.meet img{width:min(18rem,80%);height:auto;margin:auto;display:block;filter:drop-shadow(8px 10px 0 rgba(14,59,26,.25))}
-.mascot{display:block;width:min(20rem,70%);height:auto;margin:0 0 1.5rem}
-.cols{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-top:2rem}
-.pill{border:3px solid var(--ink);border-radius:1.5rem;padding:1.25rem;background:var(--bg);position:relative}
-.pill:nth-child(odd){background:var(--yellow);color:#0e3b1a;border-color:#0e3b1a}
-.pill h3{font-size:1.5rem;margin-bottom:.4rem}
-.pill p{margin:0}
-.band{background:var(--yellow);color:#0e3b1a}
-.band .pill{background:#fff;border-color:#0e3b1a;color:#0e3b1a}
-.band .pill:nth-child(3n+2){background:var(--green);color:#fff}
-.ing{position:relative;overflow:hidden}
-.leaf{position:absolute;width:4.5rem;opacity:.9;pointer-events:none;animation:float 6s ease-in-out infinite}
-.leaf:nth-of-type(2){animation-delay:-2s}.leaf:nth-of-type(3){animation-delay:-4s}
-@keyframes float{50%{transform:translateY(-14px) rotate(8deg)}}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e3b1a;
+    --ink: #eef5e2;
+  }
+}
 
-.prices{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));margin-top:2rem}
-.tier{background:#fff;color:#0e3b1a;border:3px solid #0e3b1a;border-radius:1.5rem;padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;box-shadow:6px 6px 0 #0e3b1a}
-.tier.best{background:var(--coral);color:#fff}
-.tier .n{font:400 1.4rem var(--display)}
-.tier .p{font:400 2.6rem var(--display)}
-.tier small{opacity:.85}
-.tier .btn{margin-top:auto;text-align:center;background:#0e3b1a;box-shadow:none}
-.tier.best .btn{background:var(--yellow);color:#0e3b1a}
-.reviews{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:2rem}
-.rev{border:3px solid #0e3b1a;border-radius:1.5rem;background:#fff;color:#0e3b1a;padding:1.25rem}
-.rev b{display:block;margin-top:.5rem}
-.stars{color:#e8a200;letter-spacing:.1em}
-footer{background:var(--deep);color:#eef5e2;padding:3rem 0}
-footer img{height:3.2rem;width:auto;display:block;margin-bottom:.5rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.tick div,.leaf{animation:none}}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.0625rem/1.55 var(--body);
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 3px;
+}
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  line-height: 1;
+  margin: 0;
+}
+
+.wrap {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  border: 3px solid #0e3b1a;
+  background: var(--coral);
+  color: #fff;
+  font: 700 1rem var(--body);
+  padding: .7rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 #0e3b1a;
+  transition: transform .12s, box-shadow .12s;
+}
+
+.btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #0e3b1a;
+}
+
+.sale {
+  background: var(--coral);
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  padding: .5rem 1rem;
+  font-size: .95rem;
+  position: relative;
+  z-index: 21;
+}
+
+.sale a {
+  margin-left: .5rem;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .6rem 1.25rem;
+  background: var(--yellow);
+  color: #0e3b1a;
+}
+
+nav b {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font: 400 1.5rem var(--display);
+  letter-spacing: .02em;
+}
+
+nav b img {
+  height: 2rem;
+  width: auto;
+}
+
+nav .btn {
+  padding: .4rem 1rem;
+  box-shadow: none;
+}
+
+/* Marquee */
+
+.tick {
+  overflow: hidden;
+  white-space: nowrap;
+  background: var(--deep);
+  color: var(--yellow);
+  border-block: 3px solid #0e3b1a;
+  padding: .7rem 0;
+  font: 400 1.4rem var(--display);
+}
+
+.tick.alt {
+  background: var(--yellow);
+  color: #0e3b1a;
+}
+
+.tick div {
+  display: inline-block;
+  animation: slide 24s linear infinite;
+}
+
+.tick span {
+  padding: 0 1.2rem;
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Hero */
+
+.hero {
+  height: 300vh;
+  background: var(--green);
+  color: var(--yellow);
+  position: relative;
+}
+
+.stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.stage h1 {
+  position: absolute;
+  top: 13vh;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: clamp(3rem, 13vw, 10rem);
+  padding: 0 1rem;
+}
+
+.stage p.sub {
+  position: absolute;
+  bottom: 9vh;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-weight: 500;
+  padding: 0 1.25rem;
+  color: #fff;
+}
+
+#bottle {
+  height: min(56vh, 520px);
+  width: auto;
+  will-change: transform;
+  filter: drop-shadow(0 18px 0 rgba(0,0,0,.25));
+  z-index: 2;
+}
+
+.hint {
+  position: absolute;
+  bottom: 3vh;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: .85rem;
+  color: #fff;
+  opacity: .8;
+}
+
+section {
+  padding: 5rem 0;
+}
+
+h2 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  margin-bottom: 1.25rem;
+}
+
+.lead {
+  max-width: 38rem;
+}
+
+.meet {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.meet img {
+  width: min(18rem, 80%);
+  height: auto;
+  margin: auto;
+  display: block;
+  filter: drop-shadow(8px 10px 0 rgba(14,59,26,.25));
+}
+
+.mascot {
+  display: block;
+  width: min(20rem, 70%);
+  height: auto;
+  margin: 0 0 1.5rem;
+}
+
+.cols {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  margin-top: 2rem;
+}
+
+.pill {
+  border: 3px solid var(--ink);
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  background: var(--bg);
+  position: relative;
+}
+
+.pill:nth-child(odd) {
+  background: var(--yellow);
+  color: #0e3b1a;
+  border-color: #0e3b1a;
+}
+
+.pill h3 {
+  font-size: 1.5rem;
+  margin-bottom: .4rem;
+}
+
+.pill p {
+  margin: 0;
+}
+
+.band {
+  background: var(--yellow);
+  color: #0e3b1a;
+}
+
+.band .pill {
+  background: #fff;
+  border-color: #0e3b1a;
+  color: #0e3b1a;
+}
+
+.band .pill:nth-child(3n+2) {
+  background: var(--green);
+  color: #fff;
+}
+
+.ing {
+  position: relative;
+  overflow: hidden;
+}
+
+.leaf {
+  position: absolute;
+  width: 4.5rem;
+  opacity: .9;
+  pointer-events: none;
+  animation: float 6s ease-in-out infinite;
+}
+
+.leaf:nth-of-type(2) {
+  animation-delay: -2s;
+}
+
+.leaf:nth-of-type(3) {
+  animation-delay: -4s;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-14px) rotate(8deg);
+  }
+}
+
+.prices {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  margin-top: 2rem;
+}
+
+.tier {
+  background: #fff;
+  color: #0e3b1a;
+  border: 3px solid #0e3b1a;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  box-shadow: 6px 6px 0 #0e3b1a;
+}
+
+.tier.best {
+  background: var(--coral);
+  color: #fff;
+}
+
+.tier .n {
+  font: 400 1.4rem var(--display);
+}
+
+.tier .p {
+  font: 400 2.6rem var(--display);
+}
+
+.tier small {
+  opacity: .85;
+}
+
+.tier .btn {
+  margin-top: auto;
+  text-align: center;
+  background: #0e3b1a;
+  box-shadow: none;
+}
+
+.tier.best .btn {
+  background: var(--yellow);
+  color: #0e3b1a;
+}
+
+.reviews {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  margin-top: 2rem;
+}
+
+.rev {
+  border: 3px solid #0e3b1a;
+  border-radius: 1.5rem;
+  background: #fff;
+  color: #0e3b1a;
+  padding: 1.25rem;
+}
+
+.rev b {
+  display: block;
+  margin-top: .5rem;
+}
+
+.stars {
+  color: #e8a200;
+  letter-spacing: .1em;
+}
+
+footer {
+  background: var(--deep);
+  color: #eef5e2;
+  padding: 3rem 0;
+}
+
+footer img {
+  height: 3.2rem;
+  width: auto;
+  display: block;
+  margin-bottom: .5rem;
+}
+
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  justify-content: space-between;
+}
+
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: .4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn {
+    transition: none;
+  }
+
+  .tick div, .leaf {
+    animation: none;
+  }
+}
 </style>
 </head>
+
 <body>
-<div class="sale">Launch offer: the more jars you pick, the less each one costs. <a href="#buy" style="text-decoration:underline">See packs</a></div>
-<nav><b><img src="assets/cat.png" alt="" width="42" height="32">INHALE</b><a class="btn" href="#buy">Buy now</a></nav>
+
+<div class="sale">
+  Launch offer: the more jars you pick, the less each one costs.
+  <a href="#buy" style="text-decoration:underline">See packs</a>
+</div>
+
+<nav>
+  <b><img src="cat.png" alt="" width="42" height="32">INHALE</b>
+  <a class="btn" href="#buy">Buy now</a>
+</nav>
 
 <header class="hero" id="hero">
   <div class="stage">
     <h1>Pop the cap. Clear the head.</h1>
-    <img id="bottle" src="assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/bottle.png" alt="INHALE herbal inhaler jar with a cat mascot on a yellow label" width="585" height="1040">
-    <p class="sub">A herbal inhaler for stuffy rooms, long commutes and 3&nbsp;pm slumps.</p>
+
+    <img
+      id="bottle"
+      src="bottle.png"
+      alt="INHALE herbal inhaler jar with a cat mascot on a yellow label"
+      width="585"
+      height="1040"
+    >
+
+    <p class="sub">
+      A herbal inhaler for stuffy rooms, long commutes and 3&nbsp;pm slumps.
+    </p>
+
     <div class="hint">Scroll to drop the jar ↓</div>
   </div>
 </header>
 
-<div class="tick" aria-hidden="true"><div id="t1"></div></div>
+<div class="tick" aria-hidden="true">
+  <div id="t1"></div>
+</div>
 
 <section>
   <div class="wrap meet">
     <div>
       <h2>Meet INHALE</h2>
-      <p class="lead">A pocket-size herbal inhaler for quick, cooling resets. Open it, take a slow breath, and get back to your day.</p>
+
+      <p class="lead">
+        A pocket-size herbal inhaler for quick, cooling resets.
+        Open it, take a slow breath, and get back to your day.
+      </p>
+
       <p><a class="btn" href="#buy">Try it now</a></p>
     </div>
-    <img src="assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/assets/bottle.png" alt="INHALE jar" width="585" height="1040" loading="lazy">
+
+    <img
+      src="bottle.png"
+      alt="INHALE jar"
+      width="585"
+      height="1040"
+      loading="lazy"
+    >
   </div>
 </section>
 
-<div class="tick alt" aria-hidden="true"><div id="t2"></div></div>
+<div class="tick alt" aria-hidden="true">
+  <div id="t2"></div>
+</div>
 
 <section>
   <div class="wrap">
-    <img class="mascot" src="assets/cat.png" alt="INHALE cat mascot hugging a jar" width="700" height="536" loading="lazy">
+    <img
+      class="mascot"
+      src="cat.png"
+      alt="INHALE cat mascot hugging a jar"
+      width="700"
+      height="536"
+      loading="lazy"
+    >
+
     <h2>Our story</h2>
-    <p class="lead">INHALE takes the Thai herbal inhaler tradition and turns it into a bright, loud, everyday carry. The cat on the jar is our mascot, and it approves.</p>
+
+    <p class="lead">
+      INHALE takes the Thai herbal inhaler tradition and turns it into a
+      bright, loud, everyday carry. The cat on the jar is our mascot,
+      and it approves.
+    </p>
+
     <p><a class="btn" href="#buy">Grab yours</a></p>
   </div>
 </section>
 
 <section class="ing band">
-  <svg class="leaf" style="top:2rem;right:6%" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z" fill="#2f9a2f" stroke="#0e3b1a" stroke-width="4"/><path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/></svg>
-  <svg class="leaf" style="top:45%;right:2%" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z" fill="#8be21a" stroke="#0e3b1a" stroke-width="4"/><path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/></svg>
-  <svg class="leaf" style="bottom:3rem;right:10%" viewBox="0 0 60 80" aria-hidden="true"><path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z" fill="#2f9a2f" stroke="#0e3b1a" stroke-width="4"/><path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/></svg>
+  <svg class="leaf" style="top:2rem;right:6%" viewBox="0 0 60 80" aria-hidden="true">
+    <path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z"
+      fill="#2f9a2f" stroke="#0e3b1a" stroke-width="4"/>
+    <path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/>
+  </svg>
+
+  <svg class="leaf" style="top:45%;right:2%" viewBox="0 0 60 80" aria-hidden="true">
+    <path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z"
+      fill="#8be21a" stroke="#0e3b1a" stroke-width="4"/>
+    <path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/>
+  </svg>
+
+  <svg class="leaf" style="bottom:3rem;right:10%" viewBox="0 0 60 80" aria-hidden="true">
+    <path d="M30 2C58 24 58 58 30 78 2 58 2 24 30 2Z"
+      fill="#2f9a2f" stroke="#0e3b1a" stroke-width="4"/>
+    <path d="M30 14V70" stroke="#0e3b1a" stroke-width="3"/>
+  </svg>
+
   <div class="wrap">
     <h2>What’s inside</h2>
     <div class="cols" id="ing"></div>
@@ -140,7 +575,11 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
 <section class="band" id="buy">
   <div class="wrap">
     <h2>Pick your pack</h2>
-    <p class="lead">More jars, lower price per jar. Payment is handled by Razorpay.</p>
+
+    <p class="lead">
+      More jars, lower price per jar. Payment is handled by Razorpay.
+    </p>
+
     <div class="prices" id="prices"></div>
   </div>
 </section>
@@ -154,7 +593,18 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
 
 <footer>
   <div class="wrap">
-    <div><img src="assets/cat.png" alt="" width="70" height="54"><b style="font:400 1.6rem var(--display)">INHALE</b><p>Herbal inhaler, inspired by Thai tradition.<br>Add your company name and address here.<br>Email: add your care email</p></div>
+    <div>
+      <img src="cat.png" alt="" width="70" height="54">
+
+      <b style="font:400 1.6rem var(--display)">INHALE</b>
+
+      <p>
+        Herbal inhaler, inspired by Thai tradition.<br>
+        Add your company name and address here.<br>
+        Email: add your care email
+      </p>
+    </div>
+
     <ul>
       <li><a href="#">Instagram</a></li>
       <li><a href="privacy-policy.html">Privacy policy</a></li>
@@ -168,18 +618,26 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
 
 <script>
 /* ---- EDIT THESE ---- */
-const PACKS=[ /* replace each "#" with that pack's Razorpay Payment Link */
+
+const PACKS = [
   {n:"1 jar",q:1,p:179,old:"",link:"#"},
   {n:"2 jars",q:2,p:350,old:"₹358",link:"#"},
   {n:"3 jars",q:3,p:500,old:"₹537",link:"#",best:true},
   {n:"4 jars",q:4,p:600,old:"₹716",link:"#"}
 ];
-const INGREDIENTS=[ /* replace with your real ingredients */
-  ["Peppermint","A crisp, cooling lift."],["Camphor","Strong, clean and cooling."],["Eucalyptus","Sharp and leafy."],
-  ["Lemongrass","Bright and citrusy."],["Holy basil","A rooted herbal note."],["+ more botanicals","10+ in every jar."]
+
+const INGREDIENTS = [
+  ["Peppermint","A crisp, cooling lift."],
+  ["Camphor","Strong, clean and cooling."],
+  ["Eucalyptus","Sharp and leafy."],
+  ["Lemongrass","Bright and citrusy."],
+  ["Holy basil","A rooted herbal note."],
+  ["+ more botanicals","10+ in every jar."]
 ];
-const REVIEWS=[ /* real reviews only, e.g. {t:"Short quote",by:"Name"} */ ];
-const MODES=[
+
+const REVIEWS = [];
+
+const MODES = [
   ["Work mode","For long tabs, longer calls and a quick brain reboot."],
   ["Study mode","Keep it by your notes for a breath before the next chapter."],
   ["Commute mode","Crowded ride, long route, one pocket ritual."],
@@ -188,35 +646,85 @@ const MODES=[
   ["Late-night mode","When the day stretches and you need one small reset."],
   ["Social mode","Before the plan, after the plan, always in the bag."]
 ];
-/* -------------------- */
-const $=id=>document.getElementById(id);
-const card=([h,t])=>`<div class="pill"><h3>${h}</h3><p>${t}</p></div>`;
-$("ing").innerHTML=INGREDIENTS.map(card).join("");
-$("modes").innerHTML=MODES.map(card).join("");
-$("t1").innerHTML=Array(16).fill("<span>Open. Inhale. Reset. ✦</span>").join("");
-$("t2").innerHTML=Array(16).fill("<span>Thai inspired ✦ Pocket reset ✦ Cat approved ✦ Herbal and loud</span>").join("");
-$("prices").innerHTML=PACKS.map(k=>
- `<div class="tier${k.best?" best":""}"><span class="n">${k.n}</span><span class="p">₹${k.p}</span>`+
- `<small>${k.old?`<s>${k.old}</s> · `:""}₹${Math.round(k.p/k.q)} per jar</small>`+
- `<a class="btn" href="${k.link}" data-pack="${k.n}">Buy ${k.n}</a></div>`).join("");
-$("prices").addEventListener("click",e=>{
- const a=e.target.closest("a[data-pack]");
- if(a&&a.getAttribute("href")==="#"){e.preventDefault();alert("Add your Razorpay Payment Link for "+a.dataset.pack+" in the PACKS list.");}
-});
-if(REVIEWS.length){$("revsec").hidden=false;
- $("revs").innerHTML=REVIEWS.map(r=>`<div class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>“${r.t}”</p><b>${r.by}</b></div>`).join("");}
 
-/* scroll-driven jar drop */
-const hero=$("hero"),b=$("bottle");
-const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-function tick(){
- const r=hero.getBoundingClientRect(),max=hero.offsetHeight-innerHeight;
- const t=Math.min(1,Math.max(0,-r.top/max));
- const e=t<.7?(t/.7):1;
- const bounce=t>.7?Math.sin((t-.7)/.3*Math.PI*2)*(1-(t-.7)/.3)*-26:0;
- b.style.transform=`translateY(${-(1-e*e)*innerHeight*.75+bounce}px) rotate(${(1-e)*-70+6}deg)`;
+/* -------------------- */
+
+const $ = id => document.getElementById(id);
+
+const card = ([h,t]) =>
+  `<div class="pill"><h3>${h}</h3><p>${t}</p></div>`;
+
+$("ing").innerHTML = INGREDIENTS.map(card).join("");
+$("modes").innerHTML = MODES.map(card).join("");
+
+$("t1").innerHTML =
+  Array(16).fill("<span>Open. Inhale. Reset. ✦</span>").join("");
+
+$("t2").innerHTML =
+  Array(16).fill(
+    "<span>Thai inspired ✦ Pocket reset ✦ Cat approved ✦ Herbal and loud</span>"
+  ).join("");
+
+$("prices").innerHTML = PACKS.map(k =>
+  `<div class="tier${k.best ? " best" : ""}">
+    <span class="n">${k.n}</span>
+    <span class="p">₹${k.p}</span>
+    <small>${k.old ? `<s>${k.old}</s> · ` : ""}₹${Math.round(k.p/k.q)} per jar</small>
+    <a class="btn" href="${k.link}" data-pack="${k.n}">Buy ${k.n}</a>
+  </div>`
+).join("");
+
+$("prices").addEventListener("click", e => {
+  const a = e.target.closest("a[data-pack]");
+
+  if (a && a.getAttribute("href") === "#") {
+    e.preventDefault();
+    alert("Add your Razorpay Payment Link for " + a.dataset.pack + " in the PACKS list.");
+  }
+});
+
+if (REVIEWS.length) {
+  $("revsec").hidden = false;
+
+  $("revs").innerHTML = REVIEWS.map(r =>
+    `<div class="rev">
+      <span class="stars" aria-label="5 stars">★★★★★</span>
+      <p>“${r.t}”</p>
+      <b>${r.by}</b>
+    </div>`
+  ).join("");
 }
-if(calm){b.style.transform="rotate(6deg)"}else{addEventListener("scroll",tick,{passive:true});addEventListener("resize",tick);tick()}
+
+/* Scroll-driven bottle animation */
+
+const hero = $("hero");
+const b = $("bottle");
+
+const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+function tick() {
+  const r = hero.getBoundingClientRect();
+  const max = hero.offsetHeight - innerHeight;
+
+  const t = Math.min(1, Math.max(0, -r.top / max));
+  const e = t < .7 ? (t / .7) : 1;
+
+  const bounce = t > .7
+    ? Math.sin((t-.7)/.3*Math.PI*2) * (1-(t-.7)/.3) * -26
+    : 0;
+
+  b.style.transform =
+    `translateY(${-(1-e*e)*innerHeight*.75+bounce}px) rotate(${(1-e)*-70+6}deg)`;
+}
+
+if (calm) {
+  b.style.transform = "rotate(6deg)";
+} else {
+  addEventListener("scroll", tick, {passive:true});
+  addEventListener("resize", tick);
+  tick();
+}
 </script>
+
 </body>
 </html>
